@@ -127,6 +127,20 @@ export default async function BlogPost({ params }: { params: Params }) {
         </div>
       </section>
 
+      {post.featured_image && (
+        <section className="bg-white pt-10">
+          <div className="max-w-5xl mx-auto px-6">
+            <img
+              src={post.featured_image}
+              alt={post.title}
+              className="w-full h-auto rounded-lg shadow-lg"
+              loading="eager"
+              fetchPriority="high"
+            />
+          </div>
+        </section>
+      )}
+
       <article className="py-16 md:py-20 bg-white">
         <div className="max-w-3xl mx-auto px-6 prose-article" dangerouslySetInnerHTML={{ __html: post.content || '' }} />
       </article>
