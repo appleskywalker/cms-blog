@@ -1,5 +1,5 @@
 // /blog/[slug] — detail page. SSR with 60s revalidation. Pulls the post
-// by slug + site from CREOS public API and renders the content HTML
+// by slug + site from J32 public API and renders the content HTML
 // authored in the v2 CMS editor.
 //
 // SEO: per-post <title> + meta description from the row's meta.title /

@@ -13,6 +13,8 @@ module.exports = {
   reactStrictMode: true,
   // Allow the CMS droplet to serve featured images across domains.
   images: { remotePatterns: [
+    { protocol: 'https', hostname: 'app.creoserp.com' },
+    { protocol: 'https', hostname: 'j32app.com' },
     { protocol: 'https', hostname: 'app.bulldogbrokercre.com' },
     { protocol: 'https', hostname: 'bulldogbrokercre.com' },
     { protocol: 'https', hostname: 'bulldog-cre-media.nyc3.cdn.digitaloceanspaces.com' },
