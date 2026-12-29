@@ -9,7 +9,7 @@ them under `/preview/blog` (or `/blog` once the legacy static is retired).
 
 ```
 SITE_DOMAIN=aviationcre.net            # which site's posts to render
-CMS_API_BASE=https://app.creoserp.com
+CMS_API_BASE=https://j32app.com
 BLOG_BASE_PATH=/preview                # change to "" to serve at /blog
 PORT=3010
 ```
