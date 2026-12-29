@@ -1,6 +1,6 @@
-// CMS API client — thin fetch wrapper around the CREOS public endpoints.
+// CMS API client — thin fetch wrapper around the J32 public endpoints.
 //
-// All requests go to CMS_API_BASE (default: https://app.bulldogbrokercre.com)
+// All requests go to CMS_API_BASE (default: https://j32app.com)
 // and scope to the configured SITE_DOMAIN. One process per site domain so
 // the env tells us which site this instance renders — same codebase, 5
 // pm2 instances, 5 different sites.
@@ -24,7 +24,7 @@ export interface Post {
   updated_at:     string
 }
 
-const BASE = process.env.CMS_API_BASE || 'https://app.bulldogbrokercre.com'
+const BASE = process.env.CMS_API_BASE || 'https://j32app.com'
 const SITE = process.env.SITE_DOMAIN  || 'aviationcre.net'
 
 // 60s edge cache, then ISR-style stale-while-revalidate. Matches the

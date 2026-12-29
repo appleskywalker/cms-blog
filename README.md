@@ -1,6 +1,6 @@
 # cms-blog
 
-A reusable Next.js blog renderer that pulls from the CREOS CMS public API.
+A reusable Next.js blog renderer that pulls from the J32 CMS public API.
 One codebase, one process per site domain. Each pm2 instance reads a
 different `SITE_DOMAIN` env var, pulls that site's posts, and renders
 them under `/preview/blog` (or `/blog` once the legacy static is retired).
@@ -9,7 +9,7 @@ them under `/preview/blog` (or `/blog` once the legacy static is retired).
 
 ```
 SITE_DOMAIN=aviationcre.net            # which site's posts to render
-CMS_API_BASE=https://app.bulldogbrokercre.com
+CMS_API_BASE=https://j32app.com
 BLOG_BASE_PATH=/preview                # change to "" to serve at /blog
 PORT=3010
 ```

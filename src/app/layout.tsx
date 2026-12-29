@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         {children}
         <Footer />
-        {/* CREOS first-party tracking beacon. Served as a static
+        {/* J32 first-party tracking beacon. Served as a static
             asset from the angelomitlocre-frontend stack
             (frontend/public/track.js) so this file updates
             independently of each cms-blog deployment. Contract:
